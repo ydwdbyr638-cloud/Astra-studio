@@ -1,0 +1,9 @@
+{
+  "name": "פתור לי - פותר שיעורי בית AI",
+  "description": "פותר שיעורי בית חכם מבוסס בינה מלאכותית בעיצוב זכוכית שקופה ויוקרתית ובעברית ישראלית טבעית",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
+
